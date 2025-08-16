@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>UK Student Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <div class="bg-gif"></div>
+  <nav>
+    <div class="nav-left">
+      <div class="uk-initial">UK</div>
+      <span class="site-title">Portfolio</span>
+    </div>
+    <div class="nav-right" id="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- HOME SECTION -->
+  <section id="home" class="glass-section">
+    <div class="typewriter-container">
+      <h1 class="typewriter"></h1>
+      <p class="desc">Welcome to my portfolio! Explore my journey through education, skills, projects, and much more.<br>
+      Passionate about tech and creativity, I strive to turn ideas into reality in the vast universe of learning.</p>
+    </div>
+    <div class="section-break"></div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about" class="glass-section">
+    <div class="profile-wrapper">
+      <img src="images/trackeng.jpeg" alt="Profile" class="profile-pic">
+      <div class="about-desc">
+        <h2>About Me</h2>
+        <p>Hi, I’m Uday a BCA student with a passion for
+            blending creativity and technology.
+            I enjoy designing simple, user-friendly digital experiences 
+            and exploring the world of coding, but my interests don’t stop there
+            I also love writing stories and sharing them through storytelling.
+            For me, every story or design is a way to connect with people and spark emotions.
+            With a dream of making a film one day, I see my journey as more than just learning tech it’s 
+            about creating, expressing, and bringing ideas to life in different forms, 
+            whether it’s through code, design, or a story waiting to be told.</p>
+      </div>
+    </div>
+    <div class="section-break"></div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="glass-section">
+    <h2>Education</h2>
+    <div class="education-timeline">
+      <div class="edu-card" style="--i:1;">
+        <h3>Primary School</h3>
+        <p>VIDYA JYOTHI SCHOOL</p>
+      </div>
+      <div class="edu-card" style="--i:3;">
+        <h3>PU</h3>
+        <p>RJS PU College</p>
+      </div>
+      <div class="edu-card" style="--i:4;">
+        <h3>Undergraduate</h3>
+        <p>BCA - CAIAS</p>
+      </div>
+    </div>
+    <div class="section-break"></div>
+  </section>
+
+  <!-- SKILLS & HOBBIES -->
+  <section id="skills" class="glass-section">
+    <h2>Skills & Hobbies</h2>
+    <div class="skills-hobbies">
+      <div class="skills">
+        <h3>Skills</h3>
+        <ul>
+          <li style="--s:1;">EXCEL</li>
+          <li style="--s:2;">HTML/CSS</li>
+          <li style="--s:3;">PYTHON</li>
+          <li style="--s:4;">STRATEGIC THINKING</li>
+          <li style="--s:5;">PROBLEM SOLVING</li>
+        </ul>
+      </div>
+      <div class="hobbies">
+        <h3>Hobbies</h3>
+        <ul>
+          <li style="--s:1;">STORY WRITING</li>
+          <li style="--s:2;">STORY TELLING</li>
+          <li style="--s:3;">FILM MAKING</li>
+          <li style="--s:4;">GAMING</li>
+          <li style="--s:5;">TRAVELLING</li>
+        </ul>
+      </div>
+    </div>
+    <div class="section-break"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="glass-section">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="https://i.pinimg.com/736x/83/30/1c/83301ce6ffa6170bee3e85cf3a21d03f.jpg" alt="Project 1">
+        <h3>Galaxy Explorer Web App</h3>
+        <p>A web app visualizing galaxies and cosmic journeys using Three.js and interactive space data.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://i.pinimg.com/736x/22/3b/d7/223bd775487dacf81864b0832b446bc5.jpg" alt="Project 2">
+        <h3>AI Chatbot</h3>
+        <p>An intelligent chatbot for student queries, built with Python and natural language understanding.</p>
+      </div>
+    </div>
+    <div class="section-break"></div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="glass-section">
+    <h2>Certificates</h2>
+    <div class="certificates-grid">
+      <div class="certificate-card">
+        <img src="images/u1.JPG" alt="Cert1">
+        <h3>Course 1</h3>
+      </div>
+      <div class="certificate-card">
+        <img src="images/u2.JPG" alt="Cert2">
+        <h3>Course 2</h3>
+      </div>
+      <div class="certificate-card">
+        <img src="images/u3.JPG" alt="Cert3">
+        <h3>Course 3</h3>
+      </div>
+    </div>
+    <div class="section-break"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="glass-section">
+    <h2>Contact Me</h2>
+    <form class="contact-form" onsubmit="return demoMessage(event)">
+      <input type="text" name="name" placeholder="Name*" required>
+      <input type="email" name="email" placeholder="Email*" required>
+      <input type="tel" name="phone" placeholder="Phone*" required>
+      <textarea name="message" rows="3" placeholder="Your message*" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <div class="contact-socials">
+  <!-- Email -->
+  <a href="mailto:batman72046@gmail.com" title="Email">
+    <i class="fas fa-envelope"></i>
+  </a>
+
+  <!-- Phone -->
+  <a href="tel:+917204671529" title="Phone">
+    <i class="fas fa-phone"></i>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/uday-kumar-a846b6369" 
+     title="LinkedIn" target="_blank">
+    <i class="fab fa-linkedin"></i>
+  </a>
+
+  <!-- GitHub -->
+  <a href="https://github.com/" 
+     title="GitHub" target="_blank">
+    <i class="fab fa-github"></i>
+  </a>
+</div>
+
+    <div id="demo-message"></div>
+    <div class="section-break"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 UDAY KUMAR Portfolio </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
